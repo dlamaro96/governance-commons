@@ -49,7 +49,7 @@ jobs:
       - name: Upload analysis independently of the findings gate
         if: ${{ always() && hashFiles('.local/sast/run/public/javascript-typescript.sarif') != '' }}
         id: ingestion
-        uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           sarif_file: .local/sast/run/public/javascript-typescript.sarif
           category: governance-commons/javascript-typescript
@@ -109,7 +109,7 @@ jobs:
       - name: Upload analysis independently of the findings gate
         if: ${{ always() && hashFiles('.local/sast/run/public/python.sarif') != '' }}
         id: ingestion
-        uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           sarif_file: .local/sast/run/public/python.sarif
           category: governance-commons/python
@@ -165,7 +165,7 @@ jobs:
       - name: Upload analysis independently of the findings gate
         if: ${{ always() && hashFiles('.local/sast/run/public/actions.sarif') != '' }}
         id: ingestion
-        uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           sarif_file: .local/sast/run/public/actions.sarif
           category: governance-commons/actions
